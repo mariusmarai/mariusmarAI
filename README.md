@@ -15,7 +15,7 @@ So I started building my own tools to fix them.
 ### Elsewhere
 - 🌐 **Writing, case studies & portfolio:** [mariusmarai.com](https://mariusmarai.com)
 - 💬 **Open networking & discussions:** [Humans of Linked In (HoLI) / Let's Connect](https://connect.mariusmarai.com)
-- 💼 **LinkedIn:** [linkedin.com/in/mariusmarai](https://www.linkedin.com/in/marius-marai)
+- 💼 **LinkedIn:** [linkedin.com/in/marius-marai](https://www.linkedin.com/in/marius-marai)
 
 ---
 *Always happy to exchange notes on operations, commercial systems, or practical AI implementations.*
